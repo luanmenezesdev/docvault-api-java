@@ -1,0 +1,19 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: ${SERVICE_NAME:docvault-api-java}
+
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:dev}
+
+app:
+  environment: ${APP_ENVIRONMENT:dev}
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    
